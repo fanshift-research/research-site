@@ -1,0 +1,13 @@
+{
+  "name": "fanshift-research-site",
+  "compatibility_date": "2026-12-26",
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    {
+      "pattern": "research.fanshift.me",
+      "custom_domain": true
+    }
+  ]
+}
